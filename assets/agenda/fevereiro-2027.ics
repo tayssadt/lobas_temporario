@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Escola das Lobas//Agenda 2027//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lobas-2027-02@escoladaslobas.com.br
+DTSTAMP:20261218T194314Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270211
+SUMMARY:Carnaval das Lobas — Lobas que Caminham 2027
+LOCATION:Paraisópolis (MG) → Aparecida · Caminho da Fé
+DESCRIPTION:Peregrinação terapêutica exclusiva para mulheres: 102 km em 
+ 7 dias\, com Eliane Flor. Encontro em Paraisópolis\, chegada das 14h às 
+ 16h.
+END:VEVENT
+END:VCALENDAR

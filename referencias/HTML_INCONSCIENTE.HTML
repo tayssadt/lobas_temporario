@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dra. Francis Paciornik · Escola do Inconsciente</title>
+  <meta name="description" content="Médica neurologista, neurofisiologista e terapeuta junguiana. Conheça a Escola do Inconsciente da Dra. Francis Paciornik.">
+  <link rel="canonical" href="https://escoladoinconsciente.com.br/">
+  <link rel="icon" href="/assets/olho.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dra. Francis Paciornik · Escola do Inconsciente">
+  <meta property="og:description" content="Médica neurologista, neurofisiologista e terapeuta junguiana.">
+  <meta property="og:image" content="https://escoladoinconsciente.com.br/assets/francis-hero.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .top {
+      position: absolute; inset: 0 0 auto; z-index: 3;
+      padding: 22px 0;
+    }
+    .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .top img { width: 132px; height: auto; filter: brightness(0) invert(1); opacity: .92; }
+    .top nav { display: flex; gap: 28px; }
+    .top nav a {
+      color: rgba(255, 255, 255, .86); text-decoration: none;
+      font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .top nav a:hover { color: var(--gold-hi); }
+
+    .hero {
+      position: relative; overflow: hidden; isolation: isolate;
+      min-height: min(860px, 100svh);
+      display: grid; align-items: end;
+      background: radial-gradient(120% 90% at 70% 30%, var(--navy-hi) 0%, var(--navy) 60%, #030818 100%);
+      color: #fff;
+    }
+    .hero picture {
+      position: absolute; z-index: -2;
+      right: max(-80px, calc((100vw - var(--max)) / 2 - 120px)); bottom: 0;
+      width: min(820px, 62vw);
+    }
+    .hero picture img { width: 100%; height: auto; -webkit-mask-image: radial-gradient(closest-side at 50% 52%, #000 62%, transparent 100%); mask-image: radial-gradient(closest-side at 50% 52%, #000 62%, transparent 100%); }
+    .hero::after {
+      content: ""; position: absolute; inset: 0; z-index: -1;
+      background: linear-gradient(90deg, rgba(3, 8, 24, .92) 0%, rgba(3, 8, 24, .55) 45%, transparent 75%),
+                  linear-gradient(0deg, rgba(3, 8, 24, .85) 0%, transparent 35%);
+    }
+    .hero .wrap { padding: 160px 0 96px; }
+    .hero-copy { max-width: 540px; }
+    .eyebrow {
+      display: inline-block; margin-bottom: 18px;
+      color: var(--gold-hi); font-size: 12px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase;
+    }
+    .hero h1 {
+      margin: 0 0 22px;
+      font: 500 clamp(40px, 6vw, 68px)/1.05 var(--serif);
+      text-shadow: 0 2px 30px rgba(0, 0, 0, .5);
+    }
+    .hero p { margin: 0 0 34px; font-size: 17px; color: rgba(255, 255, 255, .82); }
+    .hero .actions { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    .quote { background: var(--coffee); color: var(--paper-hi); padding: 56px 0; text-align: center; }
+    .quote blockquote { margin: 0 auto; max-width: 760px; font: italic 400 clamp(20px, 2.6vw, 28px)/1.45 var(--serif); }
+    .quote cite { display: block; margin-top: 16px; font: 600 12px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; font-style: normal; color: var(--gold-hi); }
+
+    .paths { padding: 96px 0; }
+    .paths h2, .about h2 { margin: 0 0 12px; font: 500 clamp(30px, 4vw, 42px)/1.15 var(--serif); color: var(--coffee); }
+    .paths .lead { margin: 0 0 48px; color: var(--muted); max-width: 560px; }
+    .grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card {
+      display: flex; flex-direction: column; gap: 14px;
+      padding: 32px 28px 28px;
+      background: var(--paper-hi); border: 1px solid var(--paper-lo); border-radius: 22px;
+      text-decoration: none;
+      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--gold-hi); box-shadow: 0 24px 50px -28px rgba(59, 42, 23, .45); }
+    .card:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .card .icon { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--coffee); color: var(--gold-hi); }
+    .card .icon svg { width: 22px; height: 22px; }
+    .card h3 { margin: 6px 0 0; font: 600 21px/1.25 var(--serif); color: var(--coffee); }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; flex: 1; }
+    .card .go { color: var(--teal); font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .card.featured { background: var(--navy); border-color: var(--navy-hi); }
+    .card.featured h3 { color: #fff; }
+    .card.featured p { color: rgba(255, 255, 255, .75); }
+    .card.featured .icon { background: var(--gold); color: #fff; }
+    .card.featured .go { color: var(--gold-hi); }
+
+    .about { padding: 0 0 104px; }
+    .about .wrap { display: grid; grid-template-columns: minmax(220px, 360px) 1fr; gap: 64px; align-items: center; }
+    .about img { width: 100%; height: auto; border-radius: 50%; aspect-ratio: 1; object-fit: cover; box-shadow: 0 0 0 10px var(--paper-hi), 0 0 0 11px var(--gold-hi), 0 30px 60px -30px rgba(59, 42, 23, .6); }
+    .about p { color: var(--ink); max-width: 600px; }
+    .about .btn { margin-top: 14px; }
+
+    @media (max-width: 860px) {
+      .top nav { display: none; }
+      .hero { align-items: end; }
+      .hero picture { right: 50%; transform: translateX(50%); width: 125vw; top: 70px; bottom: auto; }
+      .hero::after { background: linear-gradient(0deg, rgba(3, 8, 24, 1) 30%, rgba(3, 8, 24, .55) 60%, rgba(3, 8, 24, .2) 100%); }
+      .hero .wrap { padding: 62vw 0 64px; }
+      .about .wrap { grid-template-columns: 1fr; gap: 36px; justify-items: center; text-align: center; }
+      .about img { width: 240px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a href="/" aria-label="Dra. Francis Paciornik, início"><img src="/assets/logo-francis-claro.png" alt="Dra. Francis Paciornik" width="156" height="80"></a>
+      <nav aria-label="Principal">
+        <a href="/francis/dra-francis-paciornik/">Dra. Francis</a>
+        <a href="/francis/escola-do-inconsciente/">Escola do Inconsciente</a>
+        <a href="https://www.youtube.com/@escoladoinconsciente">Vídeos</a>
+        <a href="/francis/newsletter/">Newsletter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <picture><img src="/assets/francis-hero.webp" alt="Dra. Francis Paciornik sorrindo, de blazer rosa, com os braços cruzados sobre a mesa" width="1600" height="1436" fetchpriority="high"></picture>
+      <div class="wrap">
+        <div class="hero-copy">
+          <span class="eyebrow">Escola do Inconsciente</span>
+          <h1>Dra. Francis Paciornik</h1>
+          <p>Médica neurologista, neurofisiologista e terapeuta junguiana. Na Escola do Inconsciente, ensina a decifrar sonhos, sintomas e situações para mudar as finanças, as relações e o trabalho.</p>
+          <div class="actions">
+            <a class="btn btn-gold" href="/francis/escola-do-inconsciente/">Conheça a Escola</a>
+            <a class="btn btn-ghost" href="/francis/newsletter/">Assine a newsletter</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="wrap">
+        <blockquote>“Até você se tornar consciente, o inconsciente irá dirigir sua vida e você vai chamá-lo de destino.”<cite>Carl Gustav Jung</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="paths">
+      <div class="wrap">
+        <h2>Por onde começar</h2>
+        <p class="lead">Escolha a porta que combina com o seu momento.</p>
+        <div class="grid">
+          <a class="card featured" href="/francis/escola-do-inconsciente/">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>
+            <h3>Escola do Inconsciente</h3>
+            <p>Aprenda a conversar com o seu inconsciente e fortaleça o seu campo.</p>
+            <span class="go">Quero conhecer</span>
+          </a>
+          <a class="card" href="/francis/faca-a-sua-escolha/">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/></svg></span>
+            <h3>Qual deusa ou deus vive em você?</h3>
+            <p>Faça o teste e descubra qual deus ou deusa está dando as caras na sua vida.</p>
+            <span class="go">Fazer o teste</span>
+          </a>
+          <a class="card" href="/francis/newsletter/">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span>
+            <h3>Newsletter</h3>
+            <p>Assine e receba conteúdos exclusivos no seu e-mail.</p>
+            <span class="go">Assinar</span>
+          </a>
+          <a class="card" href="https://www.youtube.com/@escoladoinconsciente">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></span>
+            <h3>Vídeos no YouTube</h3>
+            <p>Aulas e conversas abertas no canal da Escola do Inconsciente.</p>
+            <span class="go">Assistir</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="wrap">
+        <img src="/assets/francis-sobre.webp" alt="Retrato da Dra. Francis Paciornik" width="800" height="800">
+        <div>
+          <span class="eyebrow" style="color: var(--gold)">Quem é</span>
+          <h2>Sou acima de tudo uma buscadora</h2>
+          <p>Médica neurologista, neurofisiologista e terapeuta junguiana, minha busca é entender o que nos faz e nos transforma. Surda profunda de nascença, desde cedo na vida entrei em contato com esse nosso mundo interior e suas forças ocultas. Hoje, dedico minha vida a transformar milhares de pessoas.</p>
+          <a class="btn btn-gold" href="/francis/dra-francis-paciornik/">Minha história</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <img src="/assets/logo-francis-claro.png" alt="Dra. Francis Paciornik" width="156" height="80">
+      <nav aria-label="Rodapé">
+        <a href="/francis/dra-francis-paciornik/">Dra. Francis</a>
+        <a href="/francis/escola-do-inconsciente/">Escola do Inconsciente</a>
+        <a href="https://www.youtube.com/@escoladoinconsciente">Vídeos</a>
+        <a href="/francis/newsletter/">Newsletter</a>
+        <a href="/francis/links/">Links</a>
+      </nav>
+      <ul class="social">
+        <li><a href="https://www.instagram.com/dra_francis_paciornik/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a></li>
+        <li><a href="https://www.youtube.com/@escoladoinconsciente" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li>
+        <li><a href="https://wa.me/5541992003417" aria-label="WhatsApp do suporte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></a></li>
+      </ul>
+      <small>© Escola do Inconsciente · Dra. Francis Paciornik</small>
+    </div>
+  </footer>
+</body>
+</html>

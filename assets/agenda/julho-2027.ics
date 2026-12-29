@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Escola das Lobas//Agenda 2027//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lobas-2027-07@escoladaslobas.com.br
+DTSTAMP:20261218T194314Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270727
+SUMMARY:Lobas que Caminham — julho 2027
+LOCATION:Campos do Jordão → Aparecida · Caminho da Fé
+DESCRIPTION:Peregrinação terapêutica exclusiva para mulheres: 50 km em 4
+  dias\, com Banlandi e Eliane Flor. Encontro em Campos do Jordão\, chegad
+ a das 14h às 16h.
+END:VEVENT
+END:VCALENDAR

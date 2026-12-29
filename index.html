@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Eliane Floriano Colombo | Psicologia e Escola das Lobas</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./css/reset.css">
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+
+    <body>
+        <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute" aria-hidden="true" width="0" height="0">
+            <symbol id="instagram" viewBox="0 0 24 24">
+                <g fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4.25"/>
+                </g>
+                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+            </symbol>
+            <symbol id="seta" viewBox="0 0 24 24">
+                <path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </symbol>
+        </svg>
+        <a class="pularMenu" href="#indice">Pular para o índice</a>
+        <header>
+            <nav class="menuSuperior" aria-label="Principal">
+                <a href="#home">Home</a>
+                <a href="#sobremim">Sobre Mim</a>
+                <button class="abrirMenu" type="button" aria-expanded="false" aria-controls="opcoes">Menu</button>
+                <div id="opcoes">
+                    <details name="servicos">
+                        <summary>Atendimentos Individuais</summary>
+                        <div class="submenu">
+                            <a href="#psicoOnLine">Psicoterapia on-line</a>
+                            <a href="#atnSist">Atendimentos Sistêmicos</a>
+                        </div>
+                    </details>
+                    <details name="servicos">
+                        <summary>Encontros Presenciais</summary>
+                        <div class="submenu">
+                            <a href="#consFami">Constelação Familiar</a>
+                        </div>
+                    </details>
+                    <details name="servicos">
+                        <summary>Universo Lobas</summary>
+                        <div class="submenu">
+                            <a href="#wlfsch">Escola das Lobas</a>
+                            <a href="#caminhoDaLoba">O Caminho da Loba · 2027</a>
+                            <a href="#lobasQueCaminham">Lobas que Caminham</a>
+                        </div>
+                    </details>
+                    <a href="#cartas">Os Caminhos das Cartas</a>
+                </div>
+            </nav>
+            <script src="./menu.js" defer></script>
+        </header>
+
+        <main class="conteudo" tabindex="0">
+            <section tabindex="-1" aria-labelledby="titulo-home" id="home" class="secao hero">
+                <div class="heroConteudo">
+                    <div class="heroRetrato">
+                        <img src="assets/imagens/perfil.jpg" alt="Eliane Floriano Colombo" width="900" height="900">
+                    </div>
+                    <div class="heroTexto">
+                        <h1 id="titulo-home" class="slogan">Eliane Floriano Colombo</h1>
+                        <p class="descricao">Psicóloga Clínica · CRP 06/130971</p>
+                        <p class="heroApresentacao">Psicologia junguiana e sistêmica para mulheres em autoconhecimento, transições de vida e reconexão com o feminino. Fundadora da Escola das Lobas.</p>
+                    </div>
+                    <nav id="indice" tabindex="-1" aria-label="Índice">
+                        <h2>Conheça cada caminho</h2>
+                        <a class="cardCaminho" href="#sobremim">
+                            <img src="assets/imagens/sobre.jpg" alt="" width="96" height="96">
+                            <span>
+                                <strong>Um pouco sobre mim</strong>
+                                Minha trajetória e como trabalho
+                            </span>
+                            <span class="seta" aria-hidden="true">→</span>
+                        </a>
+                        <a class="cardCaminho" href="#psicoOnLine">
+                            <img src="assets/imagens/psicoterapia.jpg" alt="" width="96" height="96">
+                            <span>
+                                <strong>Psicoterapia on-line</strong>
+                                Sessões individuais de 50 minutos
+                            </span>
+                            <span class="seta" aria-hidden="true">→</span>
+                        </a>
+                        <a class="cardCaminho" href="#atnSist">
+                            <img src="assets/imagens/acompanhamento.jpg" alt="" width="96" height="96">
+                            <span>
+                                <strong>Atendimentos Sistêmicos</strong>
+                                Constelação individual e acompanhamento
+                            </span>
+                            <span class="seta" aria-hidden="true">→</span>
+                        </a>
+                        <a class="cardCaminho" href="#consFami">
+                            <img src="assets/imagens/constelacao.jpg" alt="" width="96" height="96">
+                            <span>
+                                <strong>Constelação Familiar</strong>
+                                Encontros presenciais em São Paulo
+                            </span>
+                            <span class="seta" aria-hidden="true">→</span>
+                        </a>
+                        <a class="cardCaminho" href="#wlfsch">
+                            <img src="assets/imagens/escola-comunidade.jpg" alt="" width="96" height="96">
+                            <span>
+                                <strong>Escola das Lobas</strong>
+                                Comunidade gratuita de mulheres
+                            </span>
+                            <span class="seta" aria-hidden="true">→</span>
+                        </a>
+                        <a class="cardCaminho" href="#caminhoDaLoba">
+                            <img src="assets/imagens/caminho-loba.jpg" alt="" width="96" height="96">
+                            <span>
+                                <strong>O Caminho da Loba</strong>
+                                Grupo de estudos · Turma de 2027
+                            </span>
+                            <span class="seta" aria-hidden="true">→</span>
+                        </a>
+                        <a class="cardCaminho" href="#lobasQueCaminham">
+                            <img src="assets/imagens/lobas_caminham.jpg" alt="" width="96" height="96">
+                            <span>
+                                <strong>Lobas que Caminham</strong>
+                                Peregrinações terapêuticas em grupo
+                            </span>
+                            <span class="seta" aria-hidden="true">→</span>
+                        </a>
+                        <a class="cardCaminho" href="#cartas">
+                            <img src="assets/imagens/livro-cartas.jpg" alt="" width="96" height="96">
+                            <span>
+                                <strong>Os Caminhos das Cartas</strong>
+                                Livro e baralho ilustrado
+                            </span>
+                            <span class="seta" aria-hidden="true">→</span>
+                        </a>
+                    </nav>
+                </div>
+            </section>
+
+            <section tabindex="-1" aria-labelledby="titulo-sobremim" id="sobremim" class="secao">
+                <img src="assets/imagens/sobre.jpg" class="bvimg" alt="Eliane Floriano Colombo sorrindo com uma caneca nas mãos">
+                <div class="textoSecao">
+                    <h2 id="titulo-sobremim">Um pouco sobre mim</h2>
+                    <p>Sou formada em Psicologia pela Faculdade Anhanguera de São Bernardo do Campo e especialista em Psicologia Analítica, com ênfase em Mitologia, Contos e Artes, pelo Instituto Freedom. Também tenho formação em Constelação Familiar pela Apont Desenvolvimento Humano.</p>
+                    <p>Minha formação e meus estudos ampliaram meu interesse pelas histórias pessoais, pelos símbolos, pela mitologia e pelas relações familiares, temas que atravessam meu trabalho e meus projetos.</p>
+                    <p>Ao longo da minha trajetória profissional, fui construindo um trabalho voltado especialmente às mulheres, aos processos de autoconhecimento e às diferentes fases da vida.</p>
+                    <p>Sou idealizadora da Escola das Lobas, uma comunidade que reúne mulheres em torno dos estudos, do autoconhecimento e da troca de experiências. Desse universo também fazem parte as Lobas que Caminham, projeto de peregrinações e experiências de caminhada, e o Lobas & Empresas, iniciativa que incentiva a conexão e a colaboração entre mulheres empreendedoras.</p>
+                    <p>Meu trabalho reúne diferentes caminhos, mas tem um fio condutor: o interesse pelas histórias que contamos, pelos vínculos que construímos e pelas possibilidades de transformação que encontramos ao longo da vida.</p>
+                    <p>Seja bem-vinda ao meu universo de trabalho.</p>
+                    <div class="acoes">
+                        <a href="https://wa.me/5511981272176?text=Ol%C3%A1%2C%20Eliane!%20Li%20sobre%20voc%C3%AA%20e%20quero%20conversar%20sobre%20o%20seu%20trabalho." target="_blank" rel="noopener noreferrer">
+                            <img src="assets/icones/whatsapp.svg" alt="" width="22" height="22">
+                            Conversar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <nav class="navegacaoSecao" aria-label="Navegação de Um pouco sobre mim">
+                    <a href="#indice"><svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg>Voltar ao índice</a>
+                    <a href="#psicoOnLine">Psicoterapia on-line<svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg></a>
+                </nav>
+            </section>
+
+            <section tabindex="-1" aria-labelledby="titulo-psicoOnLine" id="psicoOnLine" class="secao">
+                <img src="assets/imagens/psicoterapia.jpg" class="bvimg" alt="Mulher sentada junto à janela de um consultório">
+                <div class="textoSecao">
+                    <p class="categoria">Atendimento individual</p>
+                    <h2 id="titulo-psicoOnLine">Psicoterapia on-line</h2>
+                    <p>A psicoterapia é um espaço de escuta, reflexão e elaboração, que possibilita compreender emoções, reconhecer padrões de funcionamento e construir novas maneiras de lidar com os desafios da vida.</p>
+                    <h3>Para quem é o atendimento?</h3>
+                    <p>Atendo adultos, com atenção especial às mulheres que atravessam períodos de mudança, questionamentos pessoais, dificuldades nos relacionamentos ou momentos em que sentem necessidade de compreender melhor a si mesmas.</p>
+                    <h3>Como funciona?</h3>
+                    <ul class="informacoes">
+                        <li><strong>Modalidade:</strong> on-line</li>
+                        <li><strong>Duração:</strong> 50 minutos por sessão</li>
+                        <li><strong>Atendimento:</strong> individual, mediante agendamento</li>
+                    </ul>
+                    <h3>Agendamentos e informações</h3>
+                    <p>Para conhecer melhor meu trabalho ou obter informações sobre disponibilidade de horários, entre em contato pelo WhatsApp.</p>
+                    <div class="acoes">
+                        <a href="https://wa.me/5511981272176?text=Ol%C3%A1%2C%20Eliane!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20a%20psicoterapia%20on-line%20e%20os%20hor%C3%A1rios%20dispon%C3%ADveis." target="_blank" rel="noopener noreferrer">
+                            <img src="assets/icones/whatsapp.svg" alt="" width="22" height="22">
+                            Agendar pelo WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <nav class="navegacaoSecao" aria-label="Navegação de Psicoterapia on-line">
+                    <a href="#indice"><svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg>Voltar ao índice</a>
+                    <a href="#atnSist">Atendimentos Sistêmicos<svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg></a>
+                </nav>
+            </section>
+
+            <section tabindex="-1" aria-labelledby="titulo-atnSist" id="atnSist" class="secao">
+                <img src="assets/imagens/acompanhamento.jpg" class="bvimg" alt="Figuras de madeira sobre uma mesa com livros e uma vela">
+                <div class="textoSecao">
+                    <p class="categoria">Atendimento individual</p>
+                    <h2 id="titulo-atnSist">Atendimentos Sistêmicos</h2>
+                    <h3>Modalidades de atendimento</h3>
+                    <h4>Constelação Individual com Bonecos ou Âncoras</h4>
+                    <p>Um atendimento individual que utiliza bonecos ou âncoras como recursos de representação para explorar uma questão específica, observar os vínculos envolvidos e ampliar o olhar sobre as relações familiares e pessoais.</p>
+                    <h5>Como funciona?</h5>
+                    <ul class="informacoes">
+                        <li><strong>Modalidade:</strong> on-line</li>
+                        <li><strong>Duração:</strong> 1h30 a 2h por sessão</li>
+                        <li><strong>Valores:</strong> informações disponíveis mediante contato</li>
+                    </ul>
+                    <h4>Acompanhamento Sistêmico Individual</h4>
+                    <p>Um processo de encontros quinzenais, com duração de 1h30, dedicado a um tema específico que a pessoa deseja trabalhar.</p>
+                    <p>As sessões integram exercícios e meditações sistêmicas, favorecendo a reflexão sobre as relações, a história pessoal e os padrões percebidos nas experiências de vida.</p>
+                    <h5>Como funciona?</h5>
+                    <ul class="informacoes">
+                        <li><strong>Modalidade:</strong> on-line</li>
+                        <li><strong>Frequência do acompanhamento:</strong> quinzenal</li>
+                        <li><strong>Duração:</strong> 1h30 por sessão</li>
+                        <li><strong>Valores:</strong> informações disponíveis mediante contato</li>
+                    </ul>
+                    <p>Para conhecer melhor as modalidades de atendimento, consultar os valores e verificar a disponibilidade de horários, entre em contato pelo WhatsApp.</p>
+                    <div class="acoes">
+                        <a aria-label="Falar no WhatsApp sobre os atendimentos sistêmicos" href="https://wa.me/5511981272176?text=Ol%C3%A1%2C%20Eliane!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20os%20atendimentos%20sist%C3%AAmicos%2C%20valores%20e%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">
+                            <img src="assets/icones/whatsapp.svg" alt="" width="22" height="22">
+                            Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <nav class="navegacaoSecao" aria-label="Navegação de Atendimentos Sistêmicos">
+                    <a href="#indice"><svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg>Voltar ao índice</a>
+                    <a href="#consFami">Constelação Familiar<svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg></a>
+                </nav>
+            </section>
+
+            <section tabindex="-1" aria-labelledby="titulo-consFami" id="consFami" class="secao">
+                <img src="assets/imagens/constelacao.jpg" class="bvimg" alt="Pequenas figuras de madeira dispostas em grupo">
+                <div class="textoSecao">
+                    <p class="categoria">Encontros presenciais · 2027</p>
+                    <h2 id="titulo-consFami">Constelação Familiar</h2>
+                    <h3>Modalidades de atendimento</h3>
+                    <p>Em março de 2027, iniciarei uma agenda de encontros presenciais de Constelação Familiar em São Paulo.</p>
+                    <p>Os encontros serão uma oportunidade para pessoas interessadas em olhar para suas questões pessoais e familiares a partir de uma perspectiva sistêmica, ampliando a reflexão sobre os vínculos, os relacionamentos e os lugares que ocupamos em nossos sistemas familiares.</p>
+                    <h4>Como participar?</h4>
+                    <h5>Como participante de uma constelação</h5>
+                    <p>Para quem deseja trabalhar uma questão pessoal ou familiar por meio de uma constelação.</p>
+                    <h5>Como representante</h5>
+                    <p>Para quem deseja participar representando elementos de uma constelação, contribuindo para a dinâmica do encontro e vivenciando essa experiência.</p>
+                    <h4>Informações</h4>
+                    <ul class="informacoes">
+                        <li><strong>Local:</strong> São Paulo, capital</li>
+                        <li><strong>Início:</strong> março de 2027</li>
+                        <li><strong>Modalidade:</strong> presencial</li>
+                    </ul>
+                    <p>As datas, o local exato, os valores e as informações para inscrição serão divulgados em breve.</p>
+                    <h4>Quer receber informações?</h4>
+                    <p>Entre em contato pelo WhatsApp para manifestar seu interesse e receber informações sobre os próximos encontros.</p>
+                    <div class="acoes">
+                        <a href="https://wa.me/5511981272176?text=Ol%C3%A1%2C%20Eliane!%20Tenho%20interesse%20nos%20encontros%20de%20Constela%C3%A7%C3%A3o%20Familiar%20de%202027%20e%20quero%20receber%20as%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer">
+                            <img src="assets/icones/whatsapp.svg" alt="" width="22" height="22">
+                            Manifestar interesse no WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <nav class="navegacaoSecao" aria-label="Navegação de Constelação Familiar">
+                    <a href="#indice"><svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg>Voltar ao índice</a>
+                    <a href="#wlfsch">Escola das Lobas<svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg></a>
+                </nav>
+            </section>
+
+            <section tabindex="-1" aria-labelledby="titulo-wlfsch" id="wlfsch" class="secao">
+                <img src="assets/imagens/escola-comunidade.jpg" class="bvimg" alt="Mulheres reunidas em círculo ao ar livre">
+                <div class="textoSecao">
+                    <p class="categoria">Comunidade gratuita de mulheres</p>
+                    <h2 id="titulo-wlfsch">Escola das Lobas</h2>
+                    <h3>Estudar, compartilhar e caminhar juntas</h3>
+                    <p>A Escola das Lobas é uma comunidade gratuita, criada para reunir mulheres que desejam fazer parte desse espaço de troca, aprendizado e conexão.</p>
+                    <p>Por meio da comunidade, compartilhamos conteúdos, reflexões e informações sobre os projetos e experiências que fazem parte desse universo.</p>
+                    <h3>O que compartilhamos na Escola?</h3>
+                    <p>Ao longo do ano, a comunidade recebe conteúdos e propostas que podem incluir:</p>
+                    <ul>
+                        <li>Estudos sobre o universo feminino, mitologia, contos e autoconhecimento;</li>
+                        <li>Reflexões para ampliar o olhar sobre a própria história;</li>
+                        <li>O Oráculo Semanal das Lobas, compartilhado todas as sextas-feiras;</li>
+                        <li>Informações sobre grupos de estudos e experiências presenciais;</li>
+                        <li>Espaços de troca e conexão entre as participantes;</li>
+                        <li>Projetos e iniciativas que nascem dentro da comunidade.</li>
+                    </ul>
+                    <h3>Lobas &amp; Empresas</h3>
+                    <p>A Escola das Lobas também é um espaço de conexão e colaboração.</p>
+                    <p>Por meio do Lobas &amp; Empresas, abrimos espaço para conhecer e fortalecer os negócios das mulheres que fazem parte da comunidade. A proposta é incentivar a troca, a circulação de serviços e produtos e a criação de novas conexões entre empreendedoras.</p>
+                    <p>Acreditamos que crescer juntas também significa reconhecer os talentos, os projetos e os trabalhos das outras mulheres.</p>
+                    <h3>Um universo em movimento</h3>
+                    <p>A Escola das Lobas continua crescendo. Os grupos de estudos, as experiências presenciais e outros projetos fazem parte desse universo, cada um com sua proposta e seu próprio caminho.</p>
+                    <p>Seja bem-vinda à Escola das Lobas. Um espaço para aprender, compartilhar e caminhar junto com outras mulheres.</p>
+                    <div class="acoes">
+                        <a href="https://wa.me/5511981272176?text=Ol%C3%A1%2C%20Eliane!%20Quero%20entrar%20para%20a%20comunidade%20gratuita%20da%20Escola%20das%20Lobas." target="_blank" rel="noopener noreferrer">
+                            <img src="assets/icones/whatsapp.svg" alt="" width="22" height="22">
+                            Entrar para a comunidade
+                        </a>
+                    </div>
+                </div>
+                <nav class="navegacaoSecao" aria-label="Navegação de Escola das Lobas">
+                    <a href="#indice"><svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg>Voltar ao índice</a>
+                    <a href="#caminhoDaLoba">O Caminho da Loba<svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg></a>
+                </nav>
+            </section>
+
+            <section tabindex="-1" aria-labelledby="titulo-caminhoDaLoba" id="caminhoDaLoba" class="secao">
+                <img src="assets/imagens/caminho-loba.jpg" class="bvimg" alt="O livro Mulheres que Correm com os Lobos nas mãos de uma leitora">
+                <div class="textoSecao">
+                    <p class="categoria">Grupo de estudos Lobas · Programa 2027</p>
+                    <h2 id="titulo-caminhoDaLoba">O Caminho da Loba</h2>
+                    <h3>Como acontece?</h3>
+                    <p>O programa é um espaço de estudo, reflexão e troca entre mulheres.</p>
+                    <p>A cada capítulo, mergulhamos em um conto e em seus símbolos, buscando compreender os temas que ele desperta e as reflexões que pode trazer para nossa própria caminhada.</p>
+                    <p>Além dos encontros, são compartilhados conteúdos e propostas que ajudam a aprofundar a reflexão ao longo da jornada.</p>
+                    <h3>Para quem é?</h3>
+                    <p>Para mulheres que desejam:</p>
+                    <ul>
+                        <li>Conhecer e aprofundar os estudos sobre Mulheres que Correm com os Lobos;</li>
+                        <li>Reservar um tempo para o autoconhecimento e a reflexão;</li>
+                        <li>Compartilhar experiências e aprendizados com outras mulheres;</li>
+                        <li>Percorrer uma jornada de estudos de forma cuidadosa e coletiva.</li>
+                    </ul>
+                    <h3>Uma caminhada compartilhada</h3>
+                    <p>Cada turma percorre o livro em seu próprio ritmo, respeitando o tempo necessário para estudar, refletir e deixar que os contos encontrem espaço em nossas histórias.</p>
+                    <p>Mais do que buscar respostas prontas, O Caminho da Loba é um convite para caminhar junto, estudar, trocar experiências e descobrir novas possibilidades de compreensão.</p>
+                    <h3>Próxima turma</h3>
+                    <p>Uma nova turma está sendo preparada para 2027.</p>
+                    <p>As informações sobre datas, formato, investimento e inscrições serão divulgadas em breve. Entre para o grupo e receba as informações sobre a próxima jornada do Programa O Caminho da Loba.</p>
+                    <div class="acoes">
+                        <a href="https://wa.me/5511981272176?text=Ol%C3%A1%2C%20Eliane!%20Quero%20receber%20as%20informa%C3%A7%C3%B5es%20da%20pr%C3%B3xima%20turma%20do%20Programa%20O%20Caminho%20da%20Loba%202027." target="_blank" rel="noopener noreferrer">
+                            <img src="assets/icones/whatsapp.svg" alt="" width="22" height="22">
+                            Receber as informações
+                        </a>
+                    </div>
+                </div>
+                <nav class="navegacaoSecao" aria-label="Navegação de O Caminho da Loba">
+                    <a href="#indice"><svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg>Voltar ao índice</a>
+                    <a href="#lobasQueCaminham">Lobas que Caminham<svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg></a>
+                </nav>
+            </section>
+
+            <section tabindex="-1" aria-labelledby="titulo-lobasQueCaminham" id="lobasQueCaminham" class="secao">
+                <img src="assets/imagens/lobas_caminham.jpg" class="bvimg" alt="Três mulheres abraçadas diante de uma paisagem de montanhas">
+                <div class="textoSecao">
+                    <p class="categoria">Peregrinações terapêuticas</p>
+                    <h2 id="titulo-lobasQueCaminham">Lobas que Caminham</h2>
+                    <p>Caminhar com os pés na terra e o coração aberto, inspiradas em Mulheres que Correm com os Lobos</p>
+                    <p>As Lobas que Caminham são peregrinações terapêuticas com mulheres, inspiradas no livro Mulheres que Correm com os Lobos, de Clarissa Pinkola Estés. É a Mulher Selvagem saindo das páginas e ganhando corpo: em vez de apenas ler sobre ela, nós a vivenciamos caminhando.</p>
+                    <p>No caminho, cada mulher é convidada a escutar o próprio ritmo, reconhecer a força instintiva que carrega e deixar para trás, passo a passo, o que já não precisa carregar. A natureza, o silêncio, o esforço do corpo e a companhia de outras mulheres fazem parte do processo — é terapêutico porque toca, ao mesmo tempo, o corpo, as emoções e a história de cada uma.</p>
+                    <h3>O que se vive no caminho</h3>
+                    <ul>
+                        <li>A caminhada em grupo, no ritmo possível para cada mulher, com apoio e cuidado ao longo do percurso;
+                        </li>
+                        <li>Círculos de partilha, em que as histórias de cada uma encontram escuta e acolhimento;</li>
+                        <li>Os contos e símbolos de Mulheres que Correm com os Lobos como companheiros de jornada, ajudando a nomear o que se move por dentro;</li>
+                        <li>O encontro com a natureza e com o próprio corpo como templo vivo;</li>
+                        <li>O tempo de silêncio e de presença, tão raro na vida de todos os dias.</li>
+                    </ul>
+                    <h3>Como nasceu</h3>
+                    <p>Sou Eliane Floriano Colombo, psicóloga clínica de abordagem junguiana e sistêmica, consteladora familiar e condutora de círculos de mulheres e dos grupos de estudos de Mulheres que Correm com os Lobos. Foi peregrinando que esse projeto nasceu: depois de conhecer Andressa, do Caminhar pra Dentro, e de percorrer o Caminho da Agonia, em 2024, compreendi que queria levar outras mulheres a viver essa experiência. Desde então, foram três peregrinações pessoais e seis conduções das Lobas — 1.000 km percorridos nas estradas.</p>
+                    <p>Hoje, as Lobas que Caminham fazem parte do universo da Escola das Lobas e seguem em parceria com o Caminhar pra Dentro, com saídas pelo Caminho da Fé rumo a Aparecida.</p>
+                    <p>Ao caminhar, cada Loba reencontra a si mesma, a natureza e a beleza de estar viva.</p>
+                    <div class="acoes">
+                        <a class="agenda" href="./agenda/">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15h3"/></svg>
+                            Ver a Agenda 2027
+                        </a>
+                        <a aria-label="Falar no WhatsApp sobre as peregrinações" href="https://wa.me/5511981272176?text=Ol%C3%A1%2C%20Eliane!%20Quero%20saber%20mais%20sobre%20as%20peregrina%C3%A7%C3%B5es%20das%20Lobas%20que%20Caminham." target="_blank" rel="noopener noreferrer">
+                            <img src="assets/icones/whatsapp.svg" alt="" width="22" height="22">
+                            Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <nav class="navegacaoSecao" aria-label="Navegação de Lobas que Caminham">
+                    <a href="#indice"><svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg>Voltar ao índice</a>
+                    <a href="#cartas">Os Caminhos das Cartas<svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg></a>
+                </nav>
+            </section>
+
+            <section tabindex="-1" aria-labelledby="titulo-cartas" id="cartas" class="secao">
+                <img src="assets/imagens/livro-cartas.jpg" class="bvimg" alt="Capa do livro Os Caminhos das Cartas e cartas ilustradas">
+                <div class="textoSecao">
+                    <p class="categoria">Livro e baralho ilustrado</p>
+                    <h2 id="titulo-cartas">Os Caminhos das Cartas</h2>
+                    <p>Uma jornada entre Santa Sara, Maria Madalena e o universo simbólico do Baralho Cigano</p>
+                    <p>Os Caminhos das Cartas nasceu do encontro entre uma trajetória pessoal, uma viagem sonhada durante dez anos e um estudo coletivo realizado na Escola das Lobas.</p>
+                    <p>Entre a Festa de Santa Sara, em Saintes-Maries-de-la-Mer, os caminhos de Maria Madalena na região de Sainte-Baume, na França, e o reencontro com o Baralho Cigano, este livro percorre histórias, símbolos, memórias e experiências que se conectam de maneiras inesperadas.</p>
+                    <h3>Um convite para olhar além dos significados</h3>
+                    <p>O livro apresenta as 36 cartas do Baralho Cigano a partir de um olhar simbólico e reflexivo, construído ao longo de um estudo compartilhado com mulheres da Escola das Lobas.</p>
+                    <p>Em cada carta, você encontrará:</p>
+                    <ul>
+                        <li>Palavras-chave e interpretações;</li>
+                        <li>Três perguntas para reflexão;</li>
+                        <li>O Recado das Lobas, uma síntese das percepções e associações que surgiram durante os encontros.</li>
+                    </ul>
+                    <p>Mais do que apresentar significados, Os Caminhos das Cartas é um convite para olhar os símbolos com curiosidade, ampliar a percepção e encontrar, nas imagens das cartas, novas perguntas sobre a própria história.</p>
+                    <h3>As ilustrações</h3>
+                    <p>Com ilustrações de Roberta Massagli, as cartas ganharam imagens que também carregam histórias pessoais, referências culturais e elementos que nasceram de diferentes caminhos e reencontros.</p>
+                    <p>O encontro entre o estudo, as palavras e as ilustrações deu vida a um projeto construído coletivamente e cheio de significados.</p>
+                </div>
+
+                <div class="compraCartas">
+                    <h3>Como adquirir</h3>
+                    <div class="produtos">
+                        <article class="produto">
+                            <svg viewBox="0 0 48 48" aria-hidden="true">
+                                <rect x="10" y="4" width="28" height="40" rx="4"/>
+                                <path d="M17 13h14M17 19h14M17 25h9M22 38h4"/>
+                            </svg>
+                            <h4>E-book</h4>
+                            <p class="preco"><span>R$</span> 24,90</p>
+                            <p>Livro digital para ler e consultar os significados das 36 cartas.</p>
+                            <!-- <p class="disponibilidade">Disponível na Amazon</p> -->
+                            <div class="acoes">
+                                <a href="https://www.amazon.com.br/Os-caminhos-das-cartas-simb%C3%B3lico-ebook/dp/B0HKGNNMHY/ref=sr_1_1?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3KFS3K0IL0Y2Q&dib=eyJ2IjoiMSJ9.4phtkjqWTJLxAxXwVFQNwylguNeVHDTDtHXRaannJPHq1HaUuqPUtv4KcFGdm7IwIAm2uO2TjWCfbA2Xe4vgWyHI8YjCwweeZs9OH84Z_yfTyRci6Yqtf9JRt7cdL-tVz_JwZPxeqhOB8Sf7-_3Pz4hprX_rql57uACS4pHF2Q-wmsqo6OJiErNJ7wmZlkIuhzn9KgWUqesRT2XL30nvYS-0RAOLJazgHTziQtiPFdFKIs8gJB5_4lc6wdtkPfMgrgCqRj-0YonTTX3xlQgkeFt33gqg--h6FzIvJV8DEQQ.1EnMoRnNd-9p13QcUxAyRlN9GBSJv6CFgHRF1H54hPc&dib_tag=se&keywords=os+caminho+das+cartas&qid=1797620974&sprefix=os+caminhos+das+cartas%2Caps%2C218&sr=8-1"target="_blank" rel="noopener noreferrer">
+                                    Disponível na Amazon
+                                </a>
+                            </div>                             
+                        </article>
+
+                        <article class="produto kit">
+                            <span class="selo">Experiência completa</span>
+                            <svg viewBox="0 0 48 48" aria-hidden="true">
+                                <path d="M34 17V5H10a5 5 0 0 0-5 5v27a5 5 0 0 1 5-5h9M5 37a5 5 0 0 0 5 5h9M12 5v27M18 12h10"/>
+                                <rect x="23" y="20" width="20" height="24" rx="3"/>
+                                <path d="m33 25 5 7-5 7-5-7Z"/>
+                            </svg>
+                            <h4>Kit completo</h4>
+                            <p class="preco"><span>R$</span> 159,90</p>
+                            <p>Livro físico e Baralho Cigano para estudar os símbolos e praticar com as cartas.</p>
+                            <div class="acoes">
+                                <a href="https://wa.me/5511981272176?text=Ol%C3%A1%2C%20Eliane!%20Tenho%20interesse%20em%20adquirir%20o%20kit%20com%20o%20livro%20f%C3%ADsico%20e%20o%20Baralho%20Cigano%20de%20Os%20Caminhos%20das%20Cartas.%20Poderia%20me%20informar%20como%20realizar%20a%20compra%3F" target="_blank" rel="noopener noreferrer">
+                                    <img src="assets/icones/whatsapp.svg" alt="" width="22" height="22">
+                                    Quero o kit
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="produto">
+                            <svg viewBox="0 0 48 48" aria-hidden="true">
+                                <path d="m12 39-7-27a3 3 0 0 1 2-4l17-4a3 3 0 0 1 4 2l1 3"/>
+                                <rect x="16" y="13" width="25" height="31" rx="3"/>
+                                <path d="m28.5 20 6 8.5-6 8.5-6-8.5Z"/>
+                            </svg>
+                            <h4>Baralho Cigano</h4>
+                            <p class="preco"><span>R$</span> 89,90</p>
+                            <p>36 cartas ilustradas por Roberta Massagli especialmente para este projeto.</p>
+                            <div class="acoes">
+                                <a href="https://wa.me/5511981272176?text=Ol%C3%A1%2C%20Eliane!%20Tenho%20interesse%20em%20adquirir%20o%20Baralho%20Cigano%20de%20Os%20Caminhos%20das%20Cartas.%20Poderia%20me%20informar%20como%20realizar%20a%20compra%3F" target="_blank" rel="noopener noreferrer">
+                                    <img src="assets/icones/whatsapp.svg" alt="" width="22" height="22">
+                                    Quero o baralho
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                    <p>Para adquirir o kit ou o baralho, entre em contato pelo WhatsApp.</p>
+
+                    <div class="encerramento">
+                        <span aria-hidden="true">✦</span>
+                        <h3>Comece esta jornada</h3>
+                        <p>Um livro para estudar, refletir e percorrer os caminhos que os símbolos podem revelar.</p>
+                        <span aria-hidden="true">✦</span>
+                    </div>
+                </div>
+                <nav class="navegacaoSecao" aria-label="Navegação de Os Caminhos das Cartas">
+                    <a href="#indice"><svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg>Voltar ao índice</a>
+                    <a href="#sobremim">Sobre mim<svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg></a>
+                </nav>
+            </section>
+
+        </main>
+
+        <a href="#indice" class="retornoIndice" aria-label="Voltar ao índice" title="Voltar ao índice" hidden>
+            <svg width="22" height="22" aria-hidden="true"><use href="#seta"/></svg>
+        </a>
+
+        <footer>
+            <p class="identidade">
+                <strong>Eliane Floriano Colombo</strong>
+                Psicóloga Clínica · CRP 06/130971
+            </p>
+            <nav class="contatos" aria-label="Redes sociais e contato">
+                <a href="https://www.instagram.com/elianneflor" target="_blank" rel="noopener noreferrer" aria-label="Eliane no Instagram, @elianneflor">
+                    <svg width="22" height="22" aria-hidden="true"><use href="#instagram"/></svg>
+                    <span class="completo">@elianneflor</span><span class="curto">Eliane</span>
+                </a>
+                <a href="https://www.instagram.com/lobasquecaminham" target="_blank" rel="noopener noreferrer" aria-label="Lobas que Caminham no Instagram, @lobasquecaminham">
+                    <svg width="22" height="22" aria-hidden="true"><use href="#instagram"/></svg>
+                    <span class="completo">@lobasquecaminham</span><span class="curto">Lobas</span>
+                </a>
+                <a href="https://wa.me/5511981272176" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Eliane, (11) 98127-2176">
+                    <img src="assets/icones/whatsapp.svg" width="20" height="20" alt="">
+                    <span class="completo">(11) 98127-2176</span><span class="curto">WhatsApp</span>
+                </a>
+            </nav>
+            <a class="credito" href="https://www.duplessys.com.br" target="_blank" rel="noopener noreferrer" aria-label="Desenvolvido por Duplessys Sistemas de Informação">
+                <span>Desenvolvido por <strong>Duplessys</strong></span>
+                <img src="assets/logos/LogoDuplessysBranco.svg" width="60" height="60" alt="">
+            </a>
+        </footer>
+    </body>
+
+</html>
